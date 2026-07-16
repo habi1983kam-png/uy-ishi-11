@@ -1,0 +1,69 @@
+.h1{
+    background-color: orange;
+    border: 5px solid red;
+    color: white;
+    border-radius: 30px;
+    padding: 20px;
+    width: 40%;
+    margin: 0 auto;
+}
+body{
+    background-color: bisque;
+}
+.div1{
+    background-color: rgb(250, 211, 134);
+    border: 5px solid red;
+    border-radius: 30px;
+    padding: 35px;
+    width: 40%;
+    margin: 15px auto;
+}
+.div2{
+   background-color: lightpink;
+   border: 5px solid red;
+   border-radius: 30px;
+   padding: 45px;
+   width: 25%;
+   margin: 0 auto;
+}
+.div3{
+    background-color: lightblue;
+    border: 5px solid blue;
+    border-radius: 30px;
+    padding: 35px;
+    width: 20%;
+    margin: 50px auto;
+}
+.div4{
+    background-color: lightgreen;
+    border: 10px solid darkgreen;
+    border-radius: 30px;
+    padding: 35px;
+    width: 30%;
+    margin: 50px auto;
+}
+.div5{
+    background-color: violet;
+    border: 5px solid darkviolet;
+    border-radius: 30px;
+    padding: 30px;
+    width: 20%;
+    margin: 15px auto;
+}
+.div6{
+    background-color: burlywood;
+    border: 5px solid brown;
+    border-radius: 30px;
+    padding: 35px;
+    width: 25%;
+    margin: 30px auto;
+}
+.div7{
+    background-color: red;
+    border: 7px solid darkred;
+    border-radius: 20px;
+    padding: 20px;
+    width: 50%;
+    margin: 0 auto;
+    color: white;
+}
